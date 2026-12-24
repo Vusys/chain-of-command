@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ab683f1200167c0898bc8cb40d02346f",
+    "content-hash": "6990c3b96122528c697f203d73f58bfc",
     "packages": [
         {
             "name": "brick/math",
@@ -2987,7 +2987,8 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2024-09-11T13:17:53+00:00"
+            "time": "2024-09-11T13:17:53+00:00",
+            "published-time": "2024-09-11T13:21:14+00:00"
         },
         {
             "name": "psr/simple-cache",
@@ -10742,16 +10743,16 @@
         },
         {
             "name": "vusys/tetryon",
-            "version": "v0.9.0",
+            "version": "v0.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Vusys/tetryon.git",
-                "reference": "1742f064aad79f0c6fb2d16c5196e8d13ba2a39f"
+                "reference": "588c071d04e18186e90f8475f4b2e7cea3f1e248"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Vusys/tetryon/zipball/1742f064aad79f0c6fb2d16c5196e8d13ba2a39f",
-                "reference": "1742f064aad79f0c6fb2d16c5196e8d13ba2a39f",
+                "url": "https://api.github.com/repos/Vusys/tetryon/zipball/588c071d04e18186e90f8475f4b2e7cea3f1e248",
+                "reference": "588c071d04e18186e90f8475f4b2e7cea3f1e248",
                 "shasum": ""
             },
             "require": {
@@ -10816,7 +10817,8 @@
                 "issues": "https://github.com/Vusys/tetryon/issues",
                 "source": "https://github.com/Vusys/tetryon"
             },
-            "time": "2026-11-17T01:58:27+00:00"
+            "time": "2026-12-24T13:02:24+00:00",
+            "published-time": "2026-12-24T13:02:33+00:00"
         },
         {
             "name": "vusys/zefram",
@@ -10968,5 +10970,5 @@
         "php": "^8.3"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
